@@ -1,29 +1,62 @@
-<h1 align="center">Hi there, I'm <a href="https://glebkatrenko.netlify.app/" target="_blank">Gleb</a> 
-<img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" height="32"/></h1>
-<h3 align="center">AI / ML Engineer • Backend Developer • Data Enthusiast</h3>
+<div align="center">
+  <img src="assets/terminal.svg" width="100%" alt="Gleb Katrenko (@Bezzdar) — Arch Linux terminal profile; AI/ML, local LLMs, RAG and backend engineering" />
+</div><p align="center">
+  <a href="https://glebkatrenko.netlify.app/"><img alt="Portfolio" src="https://img.shields.io/badge/PORTFOLIO-0f172a?style=flat-square&logo=firefoxbrowser&logoColor=7dcfff" /></a>
+  <a href="https://github.com/Bezzdar?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/REPOSITORIES-0f172a?style=flat-square&logo=github&logoColor=bb86fc" /></a>
+  <a href="https://archlinux.org/"><img alt="Arch Linux" src="https://img.shields.io/badge/ARCH_LINUX-0f172a?style=flat-square&logo=archlinux&logoColor=1793d1" /></a>
+</p>01 / whoami
+I'm Gleb, an AI/ML engineer and backend developer interested in how intelligent systems work beneath the interface. I build local-first AI applications, document retrieval pipelines and backend services, and explore the Linux infrastructure they run on.
 
-![line](https://capsule-render.vercel.app/api?type=rect&color=gradient&height=1)
-
-[![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white)](#)
-[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)](#)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000)](#)
-[![Rust](https://img.shields.io/badge/Rust-%23000000.svg?e&logo=rust&logoColor=white)](#)
-[![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=fff)](#)
-[![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=fff)](#)
-[![Matplotlib](https://custom-icon-badges.demolab.com/badge/Matplotlib-71D291?logo=matplotlib&logoColor=fff)](#)
-[![Postgres](https://img.shields.io/badge/Postgres-%23316192.svg?logo=postgresql&logoColor=white)](#)
-[![VSCodium](https://img.shields.io/badge/VSCodium-2F80ED?logo=vscodium&logoColor=fff)](#)
-[![Ollama](https://img.shields.io/badge/Ollama-fff?logo=ollama&logoColor=000)](#)
-[![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?logo=archlinux&logoColor=white)](#)
-
-<h3 align="center">• 🧠 Working with AI, Machine Learning & Data </h3>
-<h3 align="center">• ✍️ Writing technical articles and research notes </h3>
-<h3 align="center">• 🗄️ Building efficient SQL-based systems </h3>
-<h3 align="center">• 🐧 Linux user</h3>
-
-![line](https://capsule-render.vercel.app/api?type=rect&color=gradient&height=1)
-
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Bezzdar&theme=solarized_dark)
+My current focus is on local LLMs, RAG and AI agents: connecting models to useful data, evaluating retrieval quality, and making systems easier to run and understand. Outside of AI, I'm learning systems programming, networking and Linux internals.
+02 / ls ~/projects
+Featured project
+Repository	Description	Activity
+local-rag	Local document assistant inspired by NotebookLM. Hybrid retrieval (vector search, full-text search and RRF), five chunking methods, source citations, isolated notebooks and local agents via Ollama.	
 
 
+Architecture: Python / FastAPI · Next.js · SQLite / sqlite-vec · Ollama
+Learning projects
+Repository	Focus
+data-base	Database development and SQL practice
+DSlab	C++ laboratory work
+portfolio-2	Web portfolio and CSS Flexbox
 
+
+<details>
+<summary><b>Upstream projects I follow / forks</b></summary>
+<br />Forks kept for exploration of AI infrastructure, evaluation and agent orchestration. These are upstream projects, not original implementations of mine.
+- ChemBench — chemistry-focused LLM evaluation (upstream)
+- Cognee — AI agent memory and knowledge (upstream)
+- Dify — agentic workflows (upstream)
+- Agent Framework — agent orchestration (upstream)
+- OpenClaw — personal AI assistant (upstream)
+</details>03 / cat stack.conf
+<p>
+  <b>AI &amp; backend</b><br />
+  <img alt="Python" src="https://img.shields.io/badge/Python-1a1b26?style=flat-square&logo=python&logoColor=7dcfff" />
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-1a1b26?style=flat-square&logo=fastapi&logoColor=73daca" />
+  <img alt="Ollama" src="https://img.shields.io/badge/Ollama-1a1b26?style=flat-square&logo=ollama&logoColor=c0caf5" />
+  <img alt="Elasticsearch" src="https://img.shields.io/badge/Elasticsearch-1a1b26?style=flat-square&logo=elasticsearch&logoColor=e0af68" />
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-1a1b26?style=flat-square&logo=postgresql&logoColor=7aa2f7" />
+  <img alt="SQLite" src="https://img.shields.io/badge/SQLite-1a1b26?style=flat-square&logo=sqlite&logoColor=7dcfff" />
+</p>
+<p>
+  <b>Systems &amp; infrastructure</b><br />
+  <img alt="Arch Linux" src="https://img.shields.io/badge/Arch_Linux-1a1b26?style=flat-square&logo=archlinux&logoColor=1793d1" />
+  <img alt="Bash" src="https://img.shields.io/badge/Bash-1a1b26?style=flat-square&logo=gnubash&logoColor=9ece6a" />
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-1a1b26?style=flat-square&logo=docker&logoColor=7dcfff" />
+  <img alt="Git" src="https://img.shields.io/badge/Git-1a1b26?style=flat-square&logo=git&logoColor=f7768e" />
+  <img alt="Hyprland" src="https://img.shields.io/badge/Hyprland-1a1b26?style=flat-square&logo=hyprland&logoColor=7dcfff" />
+</p>
+<p>
+  <b>Currently learning</b><br />
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-1a1b26?style=flat-square&logo=rust&logoColor=bb86fc" />
+  <img alt="C" src="https://img.shields.io/badge/C-1a1b26?style=flat-square&logo=c&logoColor=7aa2f7" />
+  <img alt="Networking" src="https://img.shields.io/badge/TCP%2FIP-1a1b26?style=flat-square&logoColor=73daca" />
+</p>04 / git log --stat
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Bezzdar&theme=tokyonight" alt="GitHub contribution history" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Bezzdar&theme=tokyonight" alt="GitHub activity statistics" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Bezzdar&theme=tokyonight" alt="Languages by commit activity" width="49%" />
+</div><sub>Cards are generated by GitHub Profile Summary Cards from available GitHub activity. Language distribution is not a measure of proficiency.</sub>
+<p align="center"><sub>BUILD / MEASURE / UNDERSTAND / ITERATE</sub></p>
