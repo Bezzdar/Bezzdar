@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="438" viewBox="0 0 1120 438" role="img" aria-labelledby="title desc">
+  <title id="title">Gleb Katrenko — Bezzdar</title>
+  <desc id="desc">Cyberpunk terminal profile. AI and ML engineering, local LLMs, retrieval augmented generation, backend development and Linux infrastructure.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0a101d"/><stop offset="1" stop-color="#090b16"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1" y1="0" y2="0">
+      <stop stop-color="#238ad9"/><stop offset=".52" stop-color="#68e2ff"/><stop offset="1" stop-color="#bb86fc"/>
+    </linearGradient>
+    <linearGradient id="layer" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#7ee8ff"/><stop offset="1" stop-color="#238ad9"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#238ad9" stop-opacity=".14"/><stop offset="1" stop-color="#238ad9" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#26354f" stroke-width=".65" opacity=".48"/>
+    </pattern>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 3.5H4" stroke="#b8d7f0" stroke-opacity=".022"/>
+    </pattern>
+    <clipPath id="clip"><rect x="1" y="1" width="1118" height="436" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1120" height="438" fill="url(#bg)"/>
+    <rect y="44" width="1120" height="350" fill="url(#grid)" opacity=".5"/>
+    <ellipse cx="190" cy="215" rx="290" ry="215" fill="url(#halo)"/>
+    <rect width="1120" height="3" fill="url(#accent)"/>
+    <rect y="3" width="1120" height="41" fill="#131827"/>
+    <path d="M0 44H1120M0 391H1120" stroke="#2b344b"/>
+    <g font-family="DejaVu Sans Mono, SFMono-Regular, Consolas, monospace">
+      <circle cx="23" cy="23" r="5" fill="#f7768e"/><circle cx="41" cy="23" r="5" fill="#e0af68"/><circle cx="59" cy="23" r="5" fill="#9ece6a"/>
+      <text x="82" y="28" font-size="13" fill="#a9b5d0">gleb@system: ~</text>
+      <text x="560" y="28" font-size="12" fill="#8291ae" text-anchor="middle">PROFILE // TERMINAL</text>
+      <rect x="973" y="12" width="124" height="22" rx="4" fill="#1c2438" stroke="#36425c"/>
+      <text x="1035" y="27" text-anchor="middle" font-size="11" fill="#7dcfff">PUBLIC PROFILE</text>
+      <!-- Animated data-stack emblem: all artwork is vector geometry. -->
+      <g transform="translate(166 211)">
+        <circle r="108" fill="none" stroke="#1c3958" stroke-width="1"/>
+        <circle r="99" fill="none" stroke="#304567" stroke-width="1" stroke-dasharray="1 6"/>
+        <g fill="none" stroke-width="1.7" stroke-linecap="round">
+          <path d="M-91 -58 A108 108 0 0 1 -21 -106 M91 58 A108 108 0 0 1 21 106" stroke="#68e2ff"/>
+          <path d="M23 -106 A108 108 0 0 1 98 -44 M-23 106 A108 108 0 0 1 -98 44" stroke="#bb86fc" opacity=".8"/>
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="32s" repeatCount="indefinite"/>
+        </g>
+        <path d="M0 -120V-73 M0 64V120" stroke="#7dcfff" stroke-dasharray="3 5" opacity=".7"/>
+        <g fill="none" stroke="#7dcfff" stroke-width="1.3" stroke-linejoin="round">
+          <path d="M-91 46L0 12 91 46 0 80Z" fill="#162c49" fill-opacity=".7"/>
+          <path d="M-91 27L0 -7 91 27 0 61Z" fill="#143b65" fill-opacity=".65" stroke="#6599f3"/>
+          <path d="M-91 -18L0 -52 91 -18 0 16Z" fill="#163b58" fill-opacity=".8"/>
+          <path d="M-91 -18V18L0 52 91 18V-18L0 16Z" fill="#101e34" stroke="#68e2ff"/>
+          <path d="M0 16V52" stroke="#366594"/>
+          <path d="M-91 -54L0 -88 91 -54 0 -20Z" fill="#12334b" fill-opacity=".6" stroke="#68e2ff"/>
+          <path d="M-69 -54L0 -80 69 -54 0 -28Z M-46 -71L46 -37 M46 -71L-46 -37" stroke="#38799d" stroke-dasharray="2 4" opacity=".8"/>
+        </g>
+        <g fill="#7dcfff">
+          <path d="M-72 -7l7 6 -7 6" fill="none" stroke="#7ee8ff" stroke-width="2"/>
+          <path d="M-57 2l39 15" fill="none" stroke="#7dcfff" stroke-width="3" stroke-linecap="round"/>
+          <path d="M-57 11l26 10" fill="none" stroke="#bb86fc" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="19" cy="26" r="2"/><circle cx="29" cy="22" r="2" opacity=".65"/><circle cx="39" cy="18" r="2" opacity=".4"/>
+          <rect x="-3" y="-112" width="6" height="6" rx="1"><animate attributeName="opacity" values=".35;1;.35" dur="2.4s" repeatCount="indefinite"/></rect>
+          <rect x="-3" y="106" width="6" height="6" rx="1"><animate attributeName="opacity" values="1;.35;1" dur="2.4s" repeatCount="indefinite"/></rect>
+        </g>
+        <g fill="#7ee8ff">
+          <circle r="3"><animateMotion path="M-91 -54L0 -88 91 -54 0 -20 -91 -54" dur="5s" repeatCount="indefinite"/></circle>
+          <circle r="2.5" fill="#bb86fc"><animateMotion path="M91 46L0 80 -91 46 0 12 91 46" dur="6s" repeatCount="indefinite"/></circle>
+        </g>
+      </g>
+      <text x="166" y="348" text-anchor="middle" font-size="13" letter-spacing="3" fill="#7dcfff">SYSTEM NODE</text>
+      <g stroke="#34425e" stroke-width="1" fill="none"><path d="M316 67V366"/><path d="M36 72h20M36 72v20M280 367h20v-20"/></g>
+      <text x="345" y="78" font-size="14" fill="#7dcfff">$</text><text x="365" y="78" font-size="14" fill="#c0caf5">whoami --verbose</text>
+      <text x="343" y="125" font-size="37" font-weight="bold" letter-spacing="-1" fill="#e6edf9">Gleb Katrenko</text>
+      <text x="345" y="151" font-size="16" fill="#bb86fc">@Bezzdar</text>
+      <path d="M345 166H1080" stroke="#34425e" stroke-dasharray="3 5"/>
+      <g font-size="15">
+        <text x="345" y="194" fill="#7dcfff">Role</text><text x="479" y="194" fill="#d5ddf3">AI / ML Engineer &amp; Backend Developer</text>
+        <text x="345" y="220" fill="#7dcfff">Focus</text><text x="479" y="220" fill="#d5ddf3">Local LLMs, RAG, agent systems</text>
+        <text x="345" y="246" fill="#7dcfff">OS</text><text x="479" y="246" fill="#d5ddf3">Linux / Unix-like systems</text>
+        <text x="345" y="272" fill="#7dcfff">Stack</text><text x="479" y="272" fill="#d5ddf3">Python, Bash, SQL, Elasticsearch</text>
+        <text x="345" y="298" fill="#7dcfff">Learning</text><text x="479" y="298" fill="#d5ddf3">Rust, networking, Linux internals</text>
+        <text x="345" y="324" fill="#7dcfff">Approach</text><text x="479" y="324" fill="#d5ddf3">Build. Measure. Understand. Iterate.</text>
+      </g>
+      <g transform="translate(345 343)">
+        <rect width="23" height="12" rx="2" fill="#238ad9"/><rect x="29" width="23" height="12" rx="2" fill="#7dcfff"/><rect x="58" width="23" height="12" rx="2" fill="#bb86fc"/><rect x="87" width="23" height="12" rx="2" fill="#f7768e"/><rect x="116" width="23" height="12" rx="2" fill="#9ece6a"/><rect x="145" width="23" height="12" rx="2" fill="#e0af68"/><rect x="174" width="23" height="12" rx="2" fill="#c0caf5"/>
+      </g>
+      <text x="1080" y="354" text-anchor="end" font-size="11" letter-spacing="1" fill="#8291ae">AI SYSTEMS / 01</text>
+      <rect y="392" width="1120" height="46" fill="#0e1422"/>
+      <text x="24" y="420" font-size="14" font-weight="bold" fill="#7dcfff">gleb@node</text>
+      <text x="103" y="420" font-size="14" fill="#8291ae">:</text><text x="113" y="420" font-size="14" fill="#bb86fc">~</text><text x="132" y="420" font-size="14" fill="#d5ddf3">$</text>
+      <rect x="150" y="406" width="9" height="17" rx="1" fill="#7dcfff"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.45;.5;.95;1" dur="1.5s" repeatCount="indefinite"/></rect>
+      <text x="1096" y="420" text-anchor="end" font-size="11" letter-spacing="1.2" fill="#8291ae">LOCAL-FIRST // LEARN BY BUILDING</text>
+    </g>
+    <rect width="1120" height="438" fill="url(#scan)" pointer-events="none"/>
+  </g>
+  <rect x=".5" y=".5" width="1119" height="437" rx="14" fill="none" stroke="#35425c"/>
+</svg>
